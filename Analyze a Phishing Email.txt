@@ -1,0 +1,124 @@
+step 1
+From:	YouTube <no-reply@youtube.com>
+To:	pujakl0912@gmail.com
+Subject:	Quarterly reminder about YouTube’s Terms of Service, Community Guidelines and Privacy Policy
+email body 
+This email is a quarterly reminder that your use of YouTube is subject to the Terms of Service, Community Guidelines and Google’s Privacy Policy. While our Terms of Service remain a legal document, we’ve done our best to make them easy to understand.
+
+ 
+The Community Guidelines, which are part of our Terms of Service, aim to make YouTube a safer community while giving creators the freedom to share a broad range of experiences and perspectives. The Community Guidelines outline what type of content isn’t allowed on YouTube. These policies apply to all types of content on our platform, including videos, comments, links and thumbnails. In addition to Community Guidelines, creators who want to monetise content on YouTube must comply with Monetization Policies.
+
+ 
+By way of due diligence as an intermediary, we also take this opportunity to remind you to comply with applicable laws such as the Indian Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021 (as amended) (the “Rules”). The generation, modification or publication of unlawful synthetic content such as deepfakes, non-consensual intimate imagery, etc is prohibited under the Rules. Violations of these terms or applicable law may result in warnings or further action including content removal, loss of access or termination of all or part of your account. Certain offences may be reported to authorities.
+
+ 
+Thank you for being part of our global community!
+YouTube
+
+ 
+
+ 
+ 
+Help Center • Email options
+
+ 
+You have received this mandatory email service announcement in connection with your use of YouTube.
+
+ 
+
+ 
+© 2026 Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA, 94043
+
+step 2
+Examine the sender's email address
+Check the sender's email address carefully.
+
+
+- Display name: PayPal Security
+- Email address: security@paypa1-support.example.com
+Observation:
+- The sender uses a suspicious domain.
+- The number 1 is used instead of the letter l in paypa1.
+- The domain does not match the official PayPal domain.
+Result: The sender address appears suspicious and may be impersonating PayPal.
+
+
+
+step 3
+
+Delivered-To: pujakl0912@gmail.com
+Received: by 2002:a05:7209:e1cb:20b0:113:9162:fce7 with SMTP id ay11-n2csp305782rbd; Thu, 10 Dec 2026 19:41:10 -0800 (PST)
+X-Received: by 2002:a05:622a:454:b0:536:69d:9cd3 with SMTP id d75a77b69052e-55e99218d61mr26921391cf.77.1796960470481; Thu, 10 Dec 2026 19:41:10 -0800 (PST)
+
+
+
+Step 4: Identify suspicious links or attachments
+Examine all links and attachments present in the email.
+
+Procedure:
+1. Look for links in the email body.
+2. Check whether the link is related to the sender's official website.
+3. Check for shortened URLs or unusual domain names.
+4. Identify unexpected attachments such as .exe, .zip, .js, or suspicious Office files.
+5. Do not click links or download attachments.
+Example:
+- Displayed link: Verify Your Account
+- Actual URL: http://youtube-security.example.com/login
+Observation:
+- The URL uses HTTP instead of HTTPS.
+- The domain contains a spelling trick (paypa1).
+- It does not match PayPal's official domain.
+Result: The mail is unsuspicious and its not lead to any fake login page.\
+
+Step 5: Look for urgent or threatening language
+Read the email body and identify words that create fear or pressure.
+
+Suspicious phrases found:
+- "URGENT!"
+- "Permanently suspended"
+- "Within 24 hours"
+- "Verify your account immediately"
+- "Permanent account closure"
+Observation: The email creates fear and urgency to force the recipient to act quickly.
+
+Result: Non of the above options are present in that mail its not a phishing mail
+Urgent and threatening language is a common phishing technique.
+
+Step 6: Check for mismatched URLs
+Check whether the displayed link matches its actual destination.
+
+Procedure:
+1. Move your mouse over the link without clicking.
+2. Observe the actual URL displayed at the bottom of your browser.
+3. Compare it with the displayed website name.
+4. Check for spelling changes, extra words, or suspicious domains.
+Example:
+Displayed website	Actual URL
+youtube Login	youtube-security.example.com
+
+Observation: The displayed identity suggests Youtube, but the URL is not there in that mail
+Result: if the mail indicates any phishing urls it may indicates a potentially fraudulent link.
+
+Step 7: Verify spelling and grammar errors
+Read the complete email and check for:
+- Incorrect spelling.
+- Grammatical mistakes.
+- Unusual sentence structures.
+- Missing punctuation.
+- Unprofessional greetings.
+- Unusual capitalization.
+Observation: The sample email has relatively correct grammar, nothing is there to suspecious
+Result: Grammar errors are not always present in phishing emails. A professionally written email can also be fraudulent. but its not fraud mail
+
+Step 8: Summarize the phishing traits found
+
+Prepare a table of all suspicious characteristics identified during the investigation.
+Phishing characteristic	Finding
+Sender address	Youtube, Genuine and trusted sender
+Email headers	No suspicious discrepancies found
+Suspicious link	No suspicious links found
+Attachments	No malicious attachments found
+Urgent language	No unnecessary urgency
+Threatening message	No threats or warnings
+Mismatched URL	Absent of URL
+Spelling/grammar	No spelling or grammatical errors
